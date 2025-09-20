@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Basit Sayaç</title>
+  </head>
+  <body>
+    <h1>Sayaç</h1>
+    <p id="sayac">0</p>
+    <button onclick="arttir()">Arttır</button>
+
+    <script>
+      let sayi = 0;
+      function arttir() {
+        sayi++;
+        document.getElementById("sayac").innerText = sayi;
+      }
+    </script>
+  </body>
+</html>
